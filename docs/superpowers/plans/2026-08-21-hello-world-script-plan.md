@@ -14,8 +14,8 @@
 
 - Both scripts live at the repo root.
 - `hello.sh` prints exactly `Hello, independent-takeover!` followed by one trailing newline (via `echo`), nothing else, exit 0.
-- `test_hello.sh` invokes it as `bash hello.sh` (not `./hello.sh`) — avoids depending on the executable bit surviving commit/checkout, a classic way for a trivial verify step to fail for a non-code reason. See `rulings/hello-world-script-1.md`.
-- The comparison in `test_hello.sh` uses command substitution (`$(bash hello.sh)`), which strips the trailing newline on both sides consistently — comparing against the bare string `Hello, independent-takeover!` (no trailing newline in the comparison target), so the assertion and the emitter agree. See `rulings/hello-world-script-1.md`.
+- `test_hello.sh` invokes it as `bash hello.sh` (not `./hello.sh`) - avoids depending on the executable bit surviving commit/checkout, a classic way for a trivial verify step to fail for a non-code reason. See `rulings/hello-world-script-1.md`.
+- The comparison in `test_hello.sh` uses command substitution (`$(bash hello.sh)`), which strips the trailing newline on both sides consistently - comparing against the bare string `Hello, independent-takeover!` (no trailing newline in the comparison target), so the assertion and the emitter agree. See `rulings/hello-world-script-1.md`.
 
 ---
 
